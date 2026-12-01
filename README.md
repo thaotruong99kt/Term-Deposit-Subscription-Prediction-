@@ -91,46 +91,6 @@ Our results support the initial hypothesis that campaign interactions are more u
 
 From a business perspective, a bank could use these findings to prioritize customers who are more likely to subscribe instead of relying only on age, occupation or other personal characteristics. However, our analysis measures predictive relationships and does not establish causality or actual improvements in campaign profitability.
 
-## Repository Structure
-
-```text
-.
-├── README.md
-├── bank-additional-full.csv
-├── bank-additional-names.txt
-├── Predict Term Deposit Subscription - final.ipynb
-└── Project Presentation_Data Mining_Term Deposit.pdf
-```
-
-[**Jupyter Notebook**](Predict%20Term%20Deposit%20Subscription%20-%20final.ipynb): Full analysis, preprocessing, model training and evaluation, including ROC curves, confusion matrices and feature importance plots.
-
-[**Project Presentation**](Project%20Presentation_Data%20Mining_Term%20Deposit.pdf): Summary of our research, results and recommendations.
-
-[**Dataset Documentation**](bank-additional-names.txt): Description of the variables and original data source.
-
-## Tools and Libraries
-
-Python 3.10, Jupyter Notebook, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn, ydata-profiling and ipywidgets.
-
-## How to Run
-
-1. Clone or download the repository.
-2. Open a terminal in the project directory and install the required packages:
-
-   ```bash
-   python -m pip install pandas numpy scipy scikit-learn matplotlib seaborn ydata-profiling ipywidgets jupyter
-   ```
-
-3. Open the notebook:
-
-   ```bash
-   jupyter notebook "Predict Term Deposit Subscription - final.ipynb"
-   ```
-
-4. Run all cells in order. The CSV file should be in the same directory as the notebook.
-
-We used Python 3.10.19. The original project does not specify exact package versions.
-
 ## Limitations and Further Research
 
 One limitation is that we used a random stratified split even though the original data is ordered by date. In future work, we would like to test the models on later campaigns to see how well they perform over time.
@@ -138,9 +98,3 @@ One limitation is that we used a random stratified split even though the origina
 We would also like to compare our results with Random Forest, XGBoost and LightGBM, and test different classification thresholds based on marketing costs and expected returns.
 
 Before using these models in practice, it would be necessary to check whether all variables are available at the time of customer selection, whether predicted probabilities are well calibrated and whether performance differs across customer groups.
-
-## References
-
-Moro, S., Cortez, P., & Rita, P. (2014). *A Data-Driven Approach to Predict the Success of Bank Telemarketing*. Decision Support Systems. [DOI: 10.1016/j.dss.2014.03.001](https://doi.org/10.1016/j.dss.2014.03.001).
-
-[UCI Machine Learning Repository: Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing)
